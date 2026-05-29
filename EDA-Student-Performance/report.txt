@@ -1,0 +1,10 @@
+Findings:
+
+1. Writing score and reading score are highly correlated.
+
+2. Students scoring high in math often score high in writing.
+
+3. Few outliers exist in reading scores.
+
+Conclusion:
+EDA helps identify important relationships in performance.
